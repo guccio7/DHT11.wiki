@@ -216,4 +216,230 @@ nodejsとnpmをインストールします。
 `make[1]: Leaving directory '/home/pi/Downloads/bcm2835-1.52'`
 `pi@raspberrypi:~/Downloads/bcm2835-1.52 $ `
 
+`pi@raspberrypi:~/Downloads/bcm2835-1.52 $ npm install node-dht-sensor`
+
+`> node-dht-sensor@0.0.32 preinstall /home/pi/Downloads/bcm2835-1.52/node_modules/.staging/node-dht-sensor-345ceccb`
+`> ./check-lib.sh`
+
+`Library bcm2835 found.`
+
+`> node-dht-sensor@0.0.32 install /home/pi/Downloads/bcm2835-1.52/node_modules/node-dht-sensor`
+`> node-gyp configure`
+
+
+`> node-dht-sensor@0.0.32 postinstall /home/pi/Downloads/bcm2835-1.52/node_modules/node-dht-sensor`
+`> node-gyp build`
+
+`make: Entering directory '/home/pi/Downloads/bcm2835-1.52/node_modules/node-dht-sensor/build'`
+  `CXX(target) Release/obj.target/node_dht_sensor/node-dht-sensor.o`
+  `CXX(target) Release/obj.target/node_dht_sensor/dht-sensor.o`
+  `SOLINK_MODULE(target) Release/obj.target/node_dht_sensor.node`
+  `COPY Release/node_dht_sensor.node`
+`make: Leaving directory '/home/pi/Downloads/bcm2835-1.52/node_modules/node-dht-sensor/build'`
+`/home/pi/Downloads/bcm2835-1.52`
+`└── node-dht-sensor@0.0.32 `
+
+`npm WARN enoent ENOENT: no such file or directory, open '/home/pi/Downloads/bcm2835-1.52/package.json'`
+`npm WARN bcm2835-1.52 No description`
+`npm WARN bcm2835-1.52 No repository field.`
+`npm WARN bcm2835-1.52 No README data`
+`npm WARN bcm2835-1.52 No license field.`
+
+`pi@raspberrypi:~/Downloads/bcm2835-1.52 $ sudo npm install node-gyp -g`
+`/usr/local/bin/node-gyp -> /usr/local/lib/node_modules/node-gyp/bin/node-gyp.js`
+`/usr/local/lib`
+`└─┬ node-gyp@3.6.0 `
+  `├─┬ fstream@1.0.11 `
+  `│ └── inherits@2.0.3 `
+  `├─┬ glob@7.1.1 `
+  `│ ├── fs.realpath@1.0.0 `
+  `│ ├─┬ inflight@1.0.6 `
+  `│ │ └── wrappy@1.0.2 `
+  `│ ├── once@1.4.0 `
+  `│ └── path-is-absolute@1.0.1 `
+  `├── graceful-fs@4.1.11 `
+  `├─┬ minimatch@3.0.3 `
+  `│ └─┬ brace-expansion@1.1.7 `
+  `│   ├── balanced-match@0.4.2 `
+  `│   └── concat-map@0.0.1 `
+  `├─┬ mkdirp@0.5.1 `
+  `│ └── minimist@0.0.8 `
+  `├─┬ nopt@3.0.6 `
+  `│ └── abbrev@1.1.0 `
+  `├─┬ npmlog@4.0.2 `
+  `│ ├─┬ are-we-there-yet@1.1.4 `
+  `│ │ ├── delegates@1.0.0 `
+  `│ │ └─┬ readable-stream@2.2.9 `
+  `│ │   ├── buffer-shims@1.0.0 `
+  `│ │   ├── core-util-is@1.0.2 `
+  `│ │   ├── isarray@1.0.0 `
+  `│ │   ├── process-nextick-args@1.0.7 `
+  `│ │   ├── string_decoder@1.0.0 `
+  `│ │   └── util-deprecate@1.0.2 `
+  `│ ├── console-control-strings@1.1.0 `
+  `│ ├─┬ gauge@2.7.4 `
+  `│ │ ├── aproba@1.1.1 `
+  `│ │ ├── has-unicode@2.0.1 `
+  `│ │ ├── object-assign@4.1.1 `
+  `│ │ ├── signal-exit@3.0.2 `
+  `│ │ ├─┬ string-width@1.0.2 `
+  `│ │ │ ├── code-point-at@1.1.0 `
+  `│ │ │ └─┬ is-fullwidth-code-point@1.0.0 `
+  `│ │ │   └── number-is-nan@1.0.1 `
+  `│ │ ├─┬ strip-ansi@3.0.1 `
+  `│ │ │ └── ansi-regex@2.1.1 `
+  `│ │ └── wide-align@1.1.0 `
+  `│ └── set-blocking@2.0.0 `
+  `├─┬ osenv@0.1.4 `
+  `│ ├── os-homedir@1.0.2 `
+  `│ └── os-tmpdir@1.0.2 `
+  `├─┬ request@2.81.0 `
+  `│ ├── aws-sign2@0.6.0 `
+  `│ ├── aws4@1.6.0 `
+  `│ ├── caseless@0.12.0 `
+  `│ ├─┬ combined-stream@1.0.5 `
+  `│ │ └── delayed-stream@1.0.0 `
+  `│ ├── extend@3.0.1 `
+  `│ ├── forever-agent@0.6.1 `
+  `│ ├─┬ form-data@2.1.4 `
+  `│ │ └── asynckit@0.4.0 `
+  `│ ├─┬ har-validator@4.2.1 `
+  `│ │ ├─┬ ajv@4.11.7 `
+  `│ │ │ ├── co@4.6.0 `
+  `│ │ │ └─┬ json-stable-stringify@1.0.1 `
+  `│ │ │   └── jsonify@0.0.0 `
+  `│ │ └── har-schema@1.0.5 `
+  `│ ├─┬ hawk@3.1.3 `
+  `│ │ ├── boom@2.10.1 `
+  `│ │ ├── cryptiles@2.0.5 `
+  `│ │ ├── hoek@2.16.3 `
+  `│ │ └── sntp@1.0.9 `
+  `│ ├─┬ http-signature@1.1.1 `
+  `│ │ ├── assert-plus@0.2.0 `
+  `│ │ ├─┬ jsprim@1.4.0 `
+  `│ │ │ ├── assert-plus@1.0.0 `
+  `│ │ │ ├── extsprintf@1.0.2 `
+  `│ │ │ ├── json-schema@0.2.3 `
+  `│ │ │ └── verror@1.3.6 `
+  `│ │ └─┬ sshpk@1.13.0 `
+  `│ │   ├── asn1@0.2.3 `
+  `│ │   ├── assert-plus@1.0.0 `
+  `│ │   ├── bcrypt-pbkdf@1.0.1 `
+  `│ │   ├─┬ dashdash@1.14.1 `
+  `│ │   │ └── assert-plus@1.0.0 `
+  `│ │   ├── ecc-jsbn@0.1.1 `
+  `│ │   ├─┬ getpass@0.1.7 `
+  `│ │   │ └── assert-plus@1.0.0 `
+  `│ │   ├── jodid25519@1.0.2 `
+  `│ │   ├── jsbn@0.1.1 `
+  `│ │   └── tweetnacl@0.14.5 `
+  `│ ├── is-typedarray@1.0.0 `
+  `│ ├── isstream@0.1.2 `
+  `│ ├── json-stringify-safe@5.0.1 `
+  `│ ├─┬ mime-types@2.1.15 `
+  `│ │ └── mime-db@1.27.0 `
+  `│ ├── oauth-sign@0.8.2 `
+  `│ ├── performance-now@0.2.0 `
+  `│ ├── qs@6.4.0 `
+  `│ ├── safe-buffer@5.0.1 `
+  `│ ├── stringstream@0.0.5 `
+  `│ ├─┬ tough-cookie@2.3.2 `
+  `│ │ └── punycode@1.4.1 `
+  `│ ├── tunnel-agent@0.6.0 `
+  `│ └── uuid@3.0.1 `
+  `├── rimraf@2.6.1 `
+  `├── semver@5.3.0 `
+  `├─┬ tar@2.2.1 `
+  `│ └── block-stream@0.0.9 `
+  `└─┬ which@1.2.14 `
+    `└── isexe@2.0.0 `
+
+
+`pi@raspberrypi:~/Downloads/bcm2835-1.52/node_modules $ ls`
+`abbrev                   fstream                  number-is-nan`
+`ajv                      fstream-ignore           oauth-sign`
+`ansi-regex               gauge                    object-assign`
+`aproba                   getpass                  once`
+`are-we-there-yet         glob                     path-is-absolute`
+`asn1                     graceful-fs              performance-now`
+`assert-plus              har-schema               process-nextick-args`
+`asynckit                 har-validator            punycode`
+`aws4                     has-unicode              qs`
+`aws-sign2                hawk                     rc`
+`balanced-match           hoek                     readable-stream`
+`bcrypt                   http-signature           request`
+`bcrypt-pbkdf             inflight                 rimraf`
+`bindings                 inherits                 safe-buffer`
+`block-stream             ini                      semver`
+`boom                     isarray                  set-blocking`
+`brace-expansion          is-fullwidth-code-point  signal-exit`
+`buffer-shims             isstream                 sntp`
+`caseless                 is-typedarray            sshpk`
+`co                       jodid25519               string_decoder`
+`code-point-at            jsbn                     stringstream`
+`combined-stream          jsonify                  string-width`
+`concat-map               json-schema              strip-ansi`
+`console-control-strings  json-stable-stringify    strip-json-comments`
+`core-util-is             json-stringify-safe      tar`
+`cryptiles                jsprim                   tar-pack`
+`dashdash                 mime-db                  tough-cookie`
+`debug                    mime-types               tunnel-agent`
+`deep-extend              minimatch                tweetnacl`
+`delayed-stream           minimist                 uid-number`
+`delegates                mkdirp                   util-deprecate`
+`ecc-jsbn                 ms                       uuid`
+`extend                   nan                      verror`
+`extsprintf               node-dht-sensor          wide-align`
+`forever-agent            node-pre-gyp             wrappy`
+`form-data                nopt`
+`fs.realpath              npmlog`
+`pi@raspberrypi:~/Downloads/bcm2835-1.52/node_modules $ cd node-dht-sensor/`
+`pi@raspberrypi:~/Downloads/bcm2835-1.52/node_modules/node-dht-sensor $ ls`
+`binding.gyp  check-lib.sh    dht-sensor.h  node-dht-sensor.cpp  README.md`
+`build        dht-sensor.cpp  LICENSE       package.json         test`
+`pi@raspberrypi:~/Downloads/bcm2835-1.52/node_modules/node-dht-sensor $ pwd`
+`/home/pi/Downloads/bcm2835-1.52/node_modules/node-dht-sensor`
+`pi@raspberrypi:~/Downloads/bcm2835-1.52/node_modules/node-dht-sensor $ ls`
+`binding.gyp  check-lib.sh    dht-sensor.h  node-dht-sensor.cpp  README.md`
+`build        dht-sensor.cpp  LICENSE       package.json         test`
+`pi@raspberrypi:~/Downloads/bcm2835-1.52/node_modules/node-dht-sensor $ node-gyp configure`
+`gyp info it worked if it ends with ok`
+`gyp info using node-gyp@3.6.0`
+`gyp info using node@7.8.0 | linux | arm`
+`gyp info spawn /usr/bin/python2`
+`gyp info spawn args [ '/usr/local/lib/node_modules/node-gyp/gyp/gyp_main.py',`
+`gyp info spawn args   'binding.gyp',`
+`gyp info spawn args   '-f',`
+`gyp info spawn args   'make',`
+`gyp info spawn args   '-I',`
+`gyp info spawn args   '/home/pi/Downloads/bcm2835-1.52/node_modules/node-dht-sensor/build/config.gypi',`
+`gyp info spawn args   '-I',`
+`gyp info spawn args   '/usr/local/lib/node_modules/node-gyp/addon.gypi',`
+`gyp info spawn args   '-I',`
+`gyp info spawn args   '/home/pi/.node-gyp/7.8.0/include/node/common.gypi',`
+`gyp info spawn args   '-Dlibrary=shared_library',`
+`gyp info spawn args   '-Dvisibility=default',`
+`gyp info spawn args   '-Dnode_root_dir=/home/pi/.node-gyp/7.8.0',`
+`gyp info spawn args   '-Dnode_gyp_dir=/usr/local/lib/node_modules/node-gyp',`
+`gyp info spawn args   '-Dnode_lib_file=node.lib',`
+`gyp info spawn args   '-Dmodule_root_dir=/home/pi/Downloads/bcm2835-1.52/node_modules/node-dht-sensor',`
+`gyp info spawn args   '-Dnode_engine=v8',`
+`gyp info spawn args   '--depth=.',`
+`gyp info spawn args   '--no-parallel',`
+`gyp info spawn args   '--generator-output',`
+`gyp info spawn args   'build',`
+`gyp info spawn args   '-Goutput_dir=.' ]`
+`gyp info ok `
+`pi@raspberrypi:~/Downloads/bcm2835-1.52/node_modules/node-dht-sensor $ node-gyp build`
+`gyp info it worked if it ends with ok`
+`gyp info using node-gyp@3.6.0`
+`gyp info using node@7.8.0 | linux | arm`
+`gyp info spawn make`
+`gyp info spawn args [ 'BUILDTYPE=Release', '-C', 'build' ]`
+`make: Entering directory '/home/pi/Downloads/bcm2835-1.52/node_modules/node-dht-sensor/build'`
+`make: Nothing to be done for 'all'.`
+`make: Leaving directory '/home/pi/Downloads/bcm2835-1.52/node_modules/node-dht-sensor/build'`
+`gyp info ok `
+
+
 
